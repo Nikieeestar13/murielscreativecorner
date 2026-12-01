@@ -1,5 +1,17 @@
 [
   {
+    "id": "96240547-4fa1-4953-acf8-f18b57f6a4dd",
+    "name": "Reindeer",
+    "category": "Christmas",
+    "price": 580,
+    "priceDisplay": "request",
+    "description": "5 inch",
+    "images": [
+      "images/products/1ab64524-eb1f-4a35-b59f-3d0095fedc94.jpg",
+      "images/products/fcc25a4c-ba23-48ac-80b8-12f1f38f518d.jpg"
+    ]
+  },
+  {
     "id": "a11b7bb6-753b-4f8c-bd09-f218281ab3c9",
     "name": "Snow man",
     "category": "Christmas",
