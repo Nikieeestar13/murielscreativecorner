@@ -758,7 +758,7 @@
     "id": "legacy-052-reindeer",
     "name": "Rudolf Reindeer",
     "category": "Christmas",
-    "price": null,
+    "price": 600,
     "priceDisplay": "request",
     "description": "Featuring tiny antlers and a cute button nose.",
     "images": [
