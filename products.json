@@ -1,5 +1,18 @@
 [
   {
+    "id": "e30e39a7-bce4-4d3a-b77a-6c9ece485d22",
+    "name": "Benny",
+    "category": "Amigurumi/ toys",
+    "price": 650,
+    "priceDisplay": "request",
+    "description": "Benny the wise bunny! Is 6.5 inch in height",
+    "images": [
+      "images/products/d60419ec-f2d8-48a8-a822-79667beb897a.jpg",
+      "images/products/19982142-e110-4591-804f-f897789db0ad.jpg",
+      "images/products/e85621a6-2e9b-4865-b1ec-1f47a0f97211.jpg"
+    ]
+  },
+  {
     "id": "8c88e191-5399-4fd6-884a-1129415ea5ba",
     "name": "Christmas dog",
     "category": "Christmas",
