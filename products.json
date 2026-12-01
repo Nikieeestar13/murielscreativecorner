@@ -1,5 +1,18 @@
 [
   {
+    "id": "8c88e191-5399-4fd6-884a-1129415ea5ba",
+    "name": "Christmas dog",
+    "category": "Christmas",
+    "price": 720,
+    "priceDisplay": "request",
+    "description": "Height : 5.5 inch",
+    "images": [
+      "images/products/1ea4a0f2-fb4d-4810-b271-d21f59c138d2.jpg",
+      "images/products/5e443070-7c08-44c5-83f3-726d588c51b0.jpg",
+      "images/products/3335ddcc-d7fc-4b3a-979a-c59b5a83494f.jpg"
+    ]
+  },
+  {
     "id": "96240547-4fa1-4953-acf8-f18b57f6a4dd",
     "name": "Reindeer",
     "category": "Christmas",
