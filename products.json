@@ -1,5 +1,18 @@
 [
   {
+    "id": "415a18b5-7aa4-439c-a7e7-9bb388982dd4",
+    "name": "Moose",
+    "category": "Amigurumi/ toys",
+    "price": 560,
+    "priceDisplay": "request",
+    "description": "Height: 5.5 inch",
+    "images": [
+      "images/products/b15cc577-bccb-4bdf-b37f-d30dfc6369fd.jpg",
+      "images/products/59359561-2d1a-4345-914b-ee00b8433e4c.jpg",
+      "images/products/a84b3bde-77ea-43a4-be6a-0761a6e0e48e.jpg"
+    ]
+  },
+  {
     "id": "9d4414f3-2e90-49c7-9b40-2e677472f33f",
     "name": "Bridal bouquet",
     "category": "Flowers",
