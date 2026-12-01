@@ -638,8 +638,9 @@
     "id": "legacy-042-bears",
     "name": "Bears",
     "category": "Christmas",
-    "price": 580,
-    "description": "Un-bear-ably cute!",
+    "price": null,
+    "priceDisplay": "description",
+    "description": "Un-bear-ably cute!\n\n580 per piece",
     "images": [
       "bears.jpg",
       "bears.jpg",
