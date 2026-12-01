@@ -576,7 +576,8 @@
     "id": "legacy-037-black-cat",
     "name": "Black Cat",
     "category": "Amigurumi/ toys",
-    "price": 580,
+    "price": 970,
+    "priceDisplay": "request",
     "description": "Feelin' feline",
     "images": [
       "cat3.webp",
