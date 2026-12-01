@@ -1,5 +1,18 @@
 [
   {
+    "id": "a11b7bb6-753b-4f8c-bd09-f218281ab3c9",
+    "name": "Snow man",
+    "category": "Christmas",
+    "price": 650,
+    "priceDisplay": "request",
+    "description": "height:7 inch",
+    "images": [
+      "images/products/68e08af6-e9e1-4ee7-9d00-c68abe6e4094.jpg",
+      "images/products/8a84e26f-cd05-4dad-aeb6-f80f964c425f.jpg",
+      "images/products/201f6272-c9b2-4d1a-b814-f346343897ce.jpg"
+    ]
+  },
+  {
     "id": "415a18b5-7aa4-439c-a7e7-9bb388982dd4",
     "name": "Moose",
     "category": "Christmas",
