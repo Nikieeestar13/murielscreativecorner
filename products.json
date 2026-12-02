@@ -540,9 +540,10 @@
   },
   {
     "id": "legacy-033-kaleidocat",
-    "name": "Kaleidocat",
+    "name": "Cakeycat",
     "category": "Amigurumi/ toys",
     "price": null,
+    "priceDisplay": "request",
     "description": "Talk about yarn-tastic color!",
     "images": [
       "Kaleidocat.webp",
