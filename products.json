@@ -1,5 +1,17 @@
 [
   {
+    "id": "cb1a17e6-4af6-4c08-9f95-8cc5fe3c0167",
+    "name": "Jesus",
+    "category": "Religious",
+    "price": 3100,
+    "priceDisplay": "request",
+    "description": "height :23cm with stand",
+    "images": [
+      "images/products/96c865ee-4191-4d38-9dd7-341f22ccb17c.jpg",
+      "images/products/2f79bcd7-1c02-46c3-8d08-ee93d415910e.jpg"
+    ]
+  },
+  {
     "id": "ebcef1ea-f897-43d9-b0ee-d1f0d0be1dc2",
     "name": "Jesus",
     "category": "Religious",
