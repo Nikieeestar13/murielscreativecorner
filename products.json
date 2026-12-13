@@ -1,5 +1,17 @@
 [
   {
+    "id": "ebcef1ea-f897-43d9-b0ee-d1f0d0be1dc2",
+    "name": "Jesus",
+    "category": "Religious",
+    "price": 2900,
+    "priceDisplay": "request",
+    "description": "Height: 23cm with the stand",
+    "images": [
+      "images/products/05e99937-4a28-44fd-9544-bd0cafb24d3e.jpg",
+      "images/products/dab927a7-240b-4090-a7ce-deabb52dd7bd.jpg"
+    ]
+  },
+  {
     "id": "e30e39a7-bce4-4d3a-b77a-6c9ece485d22",
     "name": "Benny",
     "category": "Amigurumi/ toys",
