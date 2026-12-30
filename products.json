@@ -1,5 +1,17 @@
 [
   {
+    "id": "6f0e477b-68e2-4364-b9c7-0e12ed676b7d",
+    "name": "Frosty the snowman",
+    "category": "Christmas",
+    "price": 650,
+    "priceDisplay": "request",
+    "description": "Snowflakes may melt, winter may pass, but the love stitched into handmade treasures stays forever.",
+    "images": [
+      "images/products/544362a0-3faf-4048-81e3-d11254c6e292.jpg",
+      "images/products/7c86c187-4d00-4586-afac-5a1ad6d518cc.jpg"
+    ]
+  },
+  {
     "id": "ead0fafd-dfd7-4182-a346-86d173dd3406",
     "name": "Santa",
     "category": "Christmas",
