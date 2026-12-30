@@ -373,7 +373,8 @@
     "id": "legacy-017-giraffe",
     "name": "Giraffe",
     "category": "Amigurumi/ toys",
-    "price": 380,
+    "price": 580,
+    "priceDisplay": "request",
     "description": "You're giraffe-ing me crazy!",
     "images": [
       "giraffe1.webp",
