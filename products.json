@@ -1,5 +1,16 @@
 [
   {
+    "id": "ead0fafd-dfd7-4182-a346-86d173dd3406",
+    "name": "Santa",
+    "category": "Christmas",
+    "price": 950,
+    "priceDisplay": "request",
+    "description": "Santa came bearing stitches and smiles\n\nHeight-6.5inch",
+    "images": [
+      "images/products/5fbe2430-5a47-4562-ac84-369306300f72.jpg"
+    ]
+  },
+  {
     "id": "cb1a17e6-4af6-4c08-9f95-8cc5fe3c0167",
     "name": "Jesus",
     "category": "Religious",
